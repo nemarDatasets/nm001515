@@ -1,0 +1,88 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Leyla Isik": {},
+    "Andrea Tacchetti": {
+      "orcid": "0000-0001-9311-9171"
+    },
+    "Tomaso Poggio": {}
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.7910/DVN/KFYY2M",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.7910/DVN/DMT0PG",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.1152/jn.00642.2017",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.1371/journal.pcbi.1005859",
+      "identifier_type": "DOI",
+      "relation_type": "References"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001515",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001515",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "MEG action recognition data",
+  "license": "CC0-1.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "meg"
+  ],
+  "resource_type_specific": "MEG Dataset",
+  "sizes": [
+    "7.13 GB (9 files)"
+  ],
+  "formats": [
+    ".fif",
+    ".html",
+    ".json",
+    ".md",
+    ".tsv"
+  ],
+  "description": "Magnetoencephalography (MEG) recordings from 8 participants using a 306-sensor Elekta Neuromag system while they viewed 50 two-second videos of human actions (5 actors, 5 actions, 2 camera views), each repeated 20 times. The dataset supports study of how the human visual system forms fast, invariant representations of actions. It is a neural-only BIDS conversion of two Harvard Dataverse CC0 deposits, with action, actor and view metadata attached to each trial.",
+  "methods_description": "Elekta Neuromag 306-sensor MEG data, binned at 100 ms and 100 Hz, were recorded while participants viewed 50 action videos, each presented 20 times. The original binned .mat recordings were converted to BIDS-MEG FIF format, and trial annotations (action, actor, view) were derived from the stimulus design deposit. Participants gave written informed consent, and the protocol was approved by the MIT ethics committee.",
+  "keywords": [
+    {
+      "term": "MEG"
+    },
+    {
+      "term": "action recognition"
+    },
+    {
+      "term": "Visual Perception",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D014796"
+    },
+    {
+      "term": "invariant representation"
+    },
+    {
+      "term": "video stimuli"
+    },
+    {
+      "term": "Magnetoencephalography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D015225"
+    }
+  ],
+  "source_hash": "ab082f111fb125b8cb223f276dce73ec6844313d585fb98f09fc1bb87eba4065"
+}
