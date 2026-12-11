@@ -1,0 +1,22 @@
+{
+  "TaskName": "action",
+  "Manufacturer": "Elekta",
+  "PowerLineFrequency": 60,
+  "SamplingFrequency": 99.99999999999991,
+  "SoftwareFilters": "n/a",
+  "RecordingDuration": 3909.9900000000034,
+  "RecordingType": "continuous",
+  "DewarPosition": "upright",
+  "DigitizedLandmarks": false,
+  "DigitizedHeadPoints": false,
+  "MEGChannelCount": 306,
+  "MEGREFChannelCount": 0,
+  "ContinuousHeadLocalization": false,
+  "HeadCoilFrequency": [],
+  "EEGChannelCount": 0,
+  "EOGChannelCount": 0,
+  "ECGChannelCount": 0,
+  "EMGChannelCount": 0,
+  "MiscChannelCount": 0,
+  "TriggerChannelCount": 0
+}

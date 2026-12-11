@@ -1,0 +1,40 @@
+{
+  "Name": "MEG action recognition data",
+  "DatasetType": "raw",
+  "License": "CC0-1.0",
+  "Authors": [
+    "Leyla Isik",
+    "Andrea Tacchetti",
+    "Tomaso Poggio"
+  ],
+  "SourceDatasets": [
+    {
+      "URL": "https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/KFYY2M",
+      "DOI": "10.7910/DVN/KFYY2M",
+      "Version": "2.0"
+    },
+    {
+      "URL": "https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/DMT0PG",
+      "DOI": "10.7910/DVN/DMT0PG",
+      "Version": "1.0"
+    }
+  ],
+  "HowToAcknowledge": "Cite the source dataset(s) in SourceDatasets.",
+  "BIDSVersion": "1.10.0",
+  "GeneratedBy": [
+    {
+      "Name": "NEMAR BIDS curation",
+      "Description": "Neural-only open BIDS conversion from Harvard Dataverse KFYY2M (CC0-1.0); proxy stimulus videos and derived video features omitted prior to public release."
+    }
+  ],
+  "EthicsApprovals": [
+    "The MIT Committee on the Use of Humans as Experimental Subjects approved the experimental protocol. Subjects provided informed written consent before the experiment. Approval number: 0403000026. (Tacchetti et al. 2017 / Isik et al. 2018)"
+  ],
+  "ReferencesAndLinks": [
+    "https://doi.org/10.1152/jn.00642.2017",
+    "https://doi.org/10.1371/journal.pcbi.1005859",
+    "https://doi.org/10.7910/DVN/KFYY2M",
+    "https://doi.org/10.7910/DVN/DMT0PG"
+  ],
+  "Version": "1.0.0"
+}

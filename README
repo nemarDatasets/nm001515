@@ -1,0 +1,47 @@
+# MEG action recognition data
+
+Neural-only open BIDS release; third-party copyrighted stimulus videos (`stimuli/*.mp4`/`*.avi`) and derived video features (`derivatives/video-features/`) were removed prior to public release on NEMAR.
+
+## Overview
+
+Elekta Neuromag 306-sensor MEG recordings from 8 usable participants (`sub-s01` to `sub-s08`) viewing 50 two-second human action videos (5 actors x 5 actions x 2 camera views), each presented 20 times (Experiment 1 of Harvard Dataverse `10.7910/DVN/KFYY2M`).
+
+
+## Citation and contact
+
+Leyla Isik, Andrea Tacchetti, Tomaso Poggio. "MEG action recognition data and Invariant Action Recognition Dataset". Harvard Dataverse `doi:10.7910/DVN/KFYY2M` (v2.0) and `doi:10.7910/DVN/DMT0PG` (v1.0). This deposit is a neural-only BIDS conversion combining both CC0 releases.
+
+## Source & Papers
+
+- **Primary MEG paper:** Isik, L., Tacchetti, A., & Poggio, T. (2018). A fast, invariant representation for human action in the visual system. *Journal of Neurophysiology*, 119(2), 631-640. DOI: [10.1152/jn.00642.2017](https://doi.org/10.1152/jn.00642.2017)
+- **Companion analysis paper:** Tacchetti, A., Isik, L., & Poggio, T. (2017). Invariant recognition drives neural representations of action sequences. *PLoS Computational Biology*, 13(12), e1005859. DOI: [10.1371/journal.pcbi.1005859](https://doi.org/10.1371/journal.pcbi.1005859)
+- **Source deposits & provenance split:**
+  - `doi:10.7910/DVN/KFYY2M` (v2.0, "MEG action recognition data", CC0-1.0): supplies the 306-sensor binned MEG `.mat` recordings (`s01`–`s08` usable participants converted to FIF; zero-filled `s09`/`s10` omitted) and per-trial condition alignment.
+  - `doi:10.7910/DVN/DMT0PG` (v1.0, "Invariant Action Recognition Dataset", CC0-1.0): supplies the 50-video action/actor/camera-view stimulus design and `stimuli/stimuli.tsv` / `events.tsv` metadata (`stim_id`, `action`, `actor`, `view`); third-party `.avi` video proxies are omitted.
+
+## Stimuli & Events
+
+- Proxy action video clips (`stimuli/*.avi`, which were unconfirmed cell-level proxy takes rather than the exact presented 2-s trims) and derived video features (`derivatives/video-features/`) are omitted from this public NEMAR release.
+- Stimulus condition provenance metadata are retained in `stimuli/stimuli.tsv` (columns documented in `stimuli/stimuli.json`).
+- Each `*_events.tsv` contains one `video` row per trial with `stim_file` set to `n/a` while preserving `stim_id`, `action`, `actor`, `view`, `onset`, `duration`, and `stim_onset_s`.
+
+## License
+
+- **License:** CC0-1.0 (matching the upstream Harvard Dataverse KFYY2M deposit). Please cite the papers and source deposits listed in `dataset_description.json`.
+
+## Licence and ethics status (2026-12-04)
+
+- Licence recorded for this deposit: CC0-1.0 (matching the CC0-1.0 public domain dedication on both Harvard Dataverse records).
+- Ethics approvals recorded in dataset_description.json: The MIT Committee on the Use of Humans as Experimental Subjects approved the experimental protocol. Subjects provided informed written consent before the experiment. Approval number: 0403000026. (Tacchetti et al. 2017 / Isik et al. 2018).
+
+## At a glance
+
+- 8 participant(s); task(s): action (conversion is preserving BIDS structure; details in Conversion below).
+
+## Conversion
+
+Converted neural-only MEG recordings from `doi:10.7910/DVN/KFYY2M` (v2.0, subjects `s01`–`s08`, 100-ms binned 306-sensor Neuromag data at 100 Hz) into BIDS-MEG `.fif`, annotated with action/actor/view metadata derived from `doi:10.7910/DVN/DMT0PG` (v1.0); proxy `.avi` videos, video features, and `readme.rtf` are omitted.
+
+## Source files not included in this release
+
+The original upstream files that the BIDS conversion was made from (1 x .rtf) are not part of this release; only the converted BIDS data are. The exact upstream source is cited in SourceDatasets and in the Source section above.
