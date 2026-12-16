@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "MEG action recognition data",
-  "description": "Derived, temporally binned magnetoencephalography (MEG) trials from 8 participants who viewed 50 two-second videos of human actions (5 actors, 5 actions, 2 camera views), each presented 20 times. Data were collected with a 306-sensor Elekta Neuromag system to study how the visual system forms fast, invariant representations of action. This neural-only BIDS derivative release repackages the upstream v2.0 binned trials (100 ms sliding window, 10 ms step / 100 Hz step rate; 1,000 trials concatenated on a fixed 3.91 s convention, not raw continuous MEG) and provides action, actor, and view metadata for each trial.",
-  "methods_description": "Elekta Neuromag 306-sensor MEG was recorded while participants viewed 50 action videos (5 actors x 5 actions x 2 views), each presented 20 times. Upstream v2.0 data were temporally binned using a 100 ms sliding window at a 10 ms step (100 Hz step rate; 391 bins per trial covering -0.50 s to +3.50 s, bin centers -0.45 s to +3.45 s relative to video onset). The 1,000 binned trials per participant were concatenated at a fixed 3.91 s cadence into BIDS-MEG FIF files for packaging (not original continuous acquisition or real inter-trial spacing) and annotated with action, actor, and view metadata from the stimulus design deposit.",
+  "description": "A neural-only BIDS derivative of temporally binned, trial-epoched magnetoencephalography (MEG) data recorded with a 306-sensor Elekta Neuromag system from 8 participants viewing 50 two-second human action videos (5 actors, 5 actions, 2 camera views), each presented 20 times. Binned trials (100 ms window, 10 ms step) are concatenated on a fixed 3.91 s grid per participant. The dataset supports studying fast, invariant neural representations of human action recognition.",
+  "methods_description": "Elekta Neuromag 306-sensor MEG signals were averaged in a 100 ms sliding window advanced in 10 ms steps (100 Hz effective rate). Each trial has 391 time bins spanning -0.45 s to +3.45 s relative to video onset, and 1,000 trials per participant were concatenated at a fixed 3.91 s cadence into one FIF file. Stimulus condition metadata (action, actor, view) came from the companion Invariant Action Recognition Dataset.",
   "license": "CC0-1.0",
   "dataset_type": "derivative",
   "authors": {
@@ -21,15 +21,18 @@
       "term": "action recognition"
     },
     {
-      "term": "Visual Perception",
+      "term": "Magnetoencephalography",
       "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D014796"
+      "value_uri": "http://id.nlm.nih.gov/mesh/D015225"
+    },
+    {
+      "term": "visual perception"
     },
     {
       "term": "invariant representation"
     },
     {
-      "term": "video stimuli"
+      "term": "decoding"
     }
   ],
   "related_identifiers": [
@@ -77,7 +80,8 @@
     ".html",
     ".json",
     ".md",
-    ".tsv"
+    ".tsv",
+    ".yml"
   ],
-  "source_hash": "ab082f111fb125b8cb223f276dce73ec6844313d585fb98f09fc1bb87eba4065"
+  "source_hash": "39663ed8d182aa00c494ba96a80bb3b1b4f24cf172cdade8e134aa63619ccaad"
 }
