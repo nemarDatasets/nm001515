@@ -5,7 +5,7 @@
   "SamplingFrequency": 99.99999999999991,
   "SoftwareFilters": "n/a",
   "RecordingDuration": 3909.9900000000034,
-  "RecordingType": "continuous",
+  "RecordingType": "discontinuous",
   "DewarPosition": "upright",
   "DigitizedLandmarks": false,
   "DigitizedHeadPoints": false,
@@ -18,5 +18,6 @@
   "ECGChannelCount": 0,
   "EMGChannelCount": 0,
   "MiscChannelCount": 0,
-  "TriggerChannelCount": 0
+  "TriggerChannelCount": 0,
+  "TaskDescription": "Derived, temporally binned MEG trials (not raw continuous acquisition): 1,000 trials (50 two-second action videos x 20 repetitions) from Harvard Dataverse doi:10.7910/DVN/KFYY2M v2.0, binned with a 100 ms sliding window at a 10 ms step (100 Hz step rate; 391 bins per trial, bin centers -0.45 s to +3.45 s covering -0.50 s to +3.50 s relative to video onset). Trials are concatenated back-to-back on a fixed 3.91 s convention (trial k occupies [3.91*k, 3.91*(k+1)-0.01] s with video onset at 3.91*k + 0.45 s) solely for reading packaged trials; this concatenated timeline does not represent original continuous acquisition or real inter-trial spacing."
 }

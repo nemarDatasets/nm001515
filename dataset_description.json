@@ -1,6 +1,6 @@
 {
   "Name": "MEG action recognition data",
-  "DatasetType": "raw",
+  "DatasetType": "derivative",
   "License": "CC0-1.0",
   "Authors": [
     "Leyla Isik",
@@ -24,7 +24,7 @@
   "GeneratedBy": [
     {
       "Name": "NEMAR BIDS curation",
-      "Description": "Neural-only open BIDS conversion from Harvard Dataverse KFYY2M (CC0-1.0); proxy stimulus videos and derived video features omitted prior to public release."
+      "Description": "Neural-only BIDS derivative repackaging of binned, epoched MEG trials from Harvard Dataverse KFYY2M v2.0 (CC0-1.0; 100 ms sliding window, 10 ms step / 100 Hz step rate, 1,000 trials concatenated at a fixed 3.91 s cadence); proxy stimulus videos and derived video features omitted prior to public release."
     }
   ],
   "EthicsApprovals": [
@@ -36,5 +36,5 @@
     "https://doi.org/10.7910/DVN/KFYY2M",
     "https://doi.org/10.7910/DVN/DMT0PG"
   ],
-  "Version": "1.0.0"
+  "Version": "1.0.1"
 }

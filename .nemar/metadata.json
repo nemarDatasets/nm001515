@@ -2,10 +2,10 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "MEG action recognition data",
-  "description": "Magnetoencephalography (MEG) recordings from 8 participants who viewed 50 two-second videos of human actions (5 actors, 5 actions, 2 camera views), each presented 20 times. Data were collected with a 306-sensor Elekta Neuromag system to study how the visual system forms fast, invariant representations of action. This neural-only BIDS release combines two Harvard Dataverse deposits and provides action, actor and view metadata for each trial.",
-  "methods_description": "Elekta Neuromag 306-sensor MEG was recorded while participants viewed 50 action videos (5 actors x 5 actions x 2 views), each presented 20 times. Data were binned at 100 ms (100 Hz) and converted to BIDS-MEG FIF files. Trial events were annotated with action, actor and view metadata from the stimulus design deposit.",
+  "description": "Derived, temporally binned magnetoencephalography (MEG) trials from 8 participants who viewed 50 two-second videos of human actions (5 actors, 5 actions, 2 camera views), each presented 20 times. Data were collected with a 306-sensor Elekta Neuromag system to study how the visual system forms fast, invariant representations of action. This neural-only BIDS derivative release repackages the upstream v2.0 binned trials (100 ms sliding window, 10 ms step / 100 Hz step rate; 1,000 trials concatenated on a fixed 3.91 s convention, not raw continuous MEG) and provides action, actor, and view metadata for each trial.",
+  "methods_description": "Elekta Neuromag 306-sensor MEG was recorded while participants viewed 50 action videos (5 actors x 5 actions x 2 views), each presented 20 times. Upstream v2.0 data were temporally binned using a 100 ms sliding window at a 10 ms step (100 Hz step rate; 391 bins per trial covering -0.50 s to +3.50 s, bin centers -0.45 s to +3.45 s relative to video onset). The 1,000 binned trials per participant were concatenated at a fixed 3.91 s cadence into BIDS-MEG FIF files for packaging (not original continuous acquisition or real inter-trial spacing) and annotated with action, actor, and view metadata from the stimulus design deposit.",
   "license": "CC0-1.0",
-  "dataset_type": "raw",
+  "dataset_type": "derivative",
   "authors": {
     "Leyla Isik": {},
     "Andrea Tacchetti": {

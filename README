@@ -1,10 +1,18 @@
 # MEG action recognition data
 
-Neural-only open BIDS release; third-party copyrighted stimulus videos (`stimuli/*.mp4`/`*.avi`) and derived video features (`derivatives/video-features/`) were removed prior to public release on NEMAR.
+Neural-only open BIDS **derivative** release of derived, temporally binned MEG trials (not raw continuous MEG); third-party copyrighted stimulus videos (`stimuli/*.mp4`/`*.avi`) and derived video features (`derivatives/video-features/`) were removed prior to public release on NEMAR.
 
 ## Overview
 
-Elekta Neuromag 306-sensor MEG recordings from 8 usable participants (`sub-s01` to `sub-s08`) viewing 50 two-second human action videos (5 actors x 5 actions x 2 camera views), each presented 20 times (Experiment 1 of Harvard Dataverse `10.7910/DVN/KFYY2M`).
+Derived, binned Elekta Neuromag 306-sensor MEG trial data (`DatasetType: "derivative"`, `RecordingType: "discontinuous"`) from 8 usable participants (`sub-s01` to `sub-s08`) viewing 50 two-second human action videos (5 actors x 5 actions x 2 camera views), each presented 20 times (1,000 trials per participant; Experiment 1 of Harvard Dataverse `10.7910/DVN/KFYY2M`, v2.0).
+
+## Derived Binned-Trial Format & Concatenation Convention
+
+- **Not raw continuous MEG:** Upstream `doi:10.7910/DVN/KFYY2M` (v2.0) provides trial-epoched, temporally binned `.mat` arrays rather than raw continuous MEG recordings. Signals are preserved without alteration during BIDS packaging.
+- **Temporal binning (source v2.0):** 306-sensor MEG signals were averaged in a **100 ms sliding window** advanced in **10 ms steps** (effective step rate **100 Hz**, recorded as `SamplingFrequency` in `*_meg.json`).
+- **Epoch boundaries:** Each trial consists of **391 time bins** spanning bin centers from **-0.45 s to +3.45 s** relative to video onset (corresponding to 100 ms windows covering **-0.50 s to +3.50 s** around stimulus onset; the 2.0 s action video runs from `0.00 s` to `2.00 s`).
+- **Fixed 3.91-second concatenation convention:** To store all 1,000 binned trials per participant in a single BIDS-MEG `.fif` file (`391,000` samples; `RecordingDuration = 3909.99 s`), trials are concatenated back-to-back on a fixed **3.91 s** grid: trial `k` (`k = 0..999`) occupies `[3.91 * k, 3.91 * (k + 1) - 0.01]` s, and its `events.tsv` `video` onset is at `3.91 * k + 0.45` s (first onset `0.45 s`, last onset `3906.54 s`).
+- **Interpretation warning:** This concatenated 3.91 s timeline is purely a packaging convention for reading the 1,000 derived trials; it does **not** represent original continuous MEG acquisition or real inter-trial spacing. Do not apply continuous-recording analyses across trial boundaries (`3.91 * k` s).
 
 
 ## Citation and contact
@@ -40,7 +48,7 @@ Leyla Isik, Andrea Tacchetti, Tomaso Poggio. "MEG action recognition data and In
 
 ## Conversion
 
-Converted neural-only MEG recordings from `doi:10.7910/DVN/KFYY2M` (v2.0, subjects `s01`–`s08`, 100-ms binned 306-sensor Neuromag data at 100 Hz) into BIDS-MEG `.fif`, annotated with action/actor/view metadata derived from `doi:10.7910/DVN/DMT0PG` (v1.0); proxy `.avi` videos, video features, and `readme.rtf` are omitted.
+Repackaged neural-only derived MEG trials from `doi:10.7910/DVN/KFYY2M` (v2.0, subjects `s01`–`s08`, 306-sensor Neuromag data binned with a 100 ms window at a 10 ms step / 100 Hz step rate, 1,000 trials concatenated at a fixed 3.91 s cadence) into BIDS-MEG `.fif` (`DatasetType: "derivative"`, `RecordingType: "discontinuous"`), annotated with action/actor/view metadata derived from `doi:10.7910/DVN/DMT0PG` (v1.0); proxy `.avi` videos, video features, and `readme.rtf` are omitted.
 
 ## Source files not included in this release
 
