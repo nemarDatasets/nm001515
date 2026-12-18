@@ -53,3 +53,7 @@ Repackaged neural-only derived MEG trials from `doi:10.7910/DVN/KFYY2M` (v2.0, s
 ## Source files not included in this release
 
 The original upstream files that the BIDS conversion was made from (1 x .rtf) are not part of this release; only the converted BIDS data are. The exact upstream source is cited in SourceDatasets and in the Source section above.
+
+
+## Derived Representation & Epoch Convention
+This release packages derived, binned MEG trials rather than raw continuous MEG acquisition. Per the upstream v2.0 README, each trial is binned using 100 ms windows stepped every 10 ms (100 Hz step rate). In the packaged FIF files, 1,000 trials are concatenated at fixed 3.91-second offsets; these offsets are a packaging convention for reading the epochs and do not represent the original continuous acquisition timing.

@@ -1,3 +1,6 @@
+1.0.2 2026-12-18
+  - Set DatasetType=derivative and documented 100 ms window / 10 ms step / 3.91s concatenated epoch convention in README.
+
 1.0.1	2026-12-16
   - Mark dataset as BIDS derivative (`DatasetType: derivative`, `RecordingType: discontinuous`) and document the source v2.0 100 ms window / 10 ms step (100 Hz) binned-trial format, epoch boundaries (-0.50 s to +3.50 s; centers -0.45 s to +3.45 s), and fixed 3.91 s trial-concatenation packaging convention in README and per-subject MEG sidecars.
 
