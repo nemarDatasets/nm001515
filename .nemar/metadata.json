@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "MEG action recognition data",
-  "description": "A neural-only BIDS derivative of binned, epoched MEG trials from eight participants who viewed 50 two-second human action videos (5 actors, 5 actions, 2 camera views), each presented 20 times. Signals were recorded with a 306-sensor Elekta Neuromag system and averaged in 100 ms sliding windows with a 10 ms step. The dataset supports study of fast, invariant neural representations of action recognition in the human visual system.",
-  "methods_description": "Elekta Neuromag 306-sensor MEG was recorded while participants viewed 50 action videos, 20 repetitions each (1,000 trials per participant). Trials were temporally binned with a 100 ms sliding window in 10 ms steps (100 Hz step rate), giving 391 time bins per trial from -0.45 s to +3.45 s relative to video onset. The 1,000 trials were concatenated on a fixed 3.91 s grid in a single FIF file per participant. This concatenation is a packaging convention and does not reflect continuous acquisition.",
+  "description": "A neural-only BIDS derivative of binned, epoched 306-sensor Elekta Neuromag MEG trials from 8 participants who viewed 50 two-second human action videos (5 actors, 5 actions, 2 camera views), each presented 20 times. Signals were averaged in 100 ms windows with a 10 ms step. The data support studies of invariant action recognition in the human visual system. Trials are concatenated on a fixed 3.91 s grid purely as a packaging convention.",
+  "methods_description": "MEG was recorded with a 306-sensor Elekta Neuromag system while participants viewed 50 action videos, each repeated 20 times (1,000 trials per participant). Trial data were binned with a 100 ms sliding window advanced in 10 ms steps (100 Hz step rate), giving 391 time bins per trial from -0.45 s to +3.45 s relative to video onset.",
   "license": "CC0-1.0",
   "dataset_type": "derivative",
   "authors": {
@@ -27,7 +27,7 @@
       "term": "invariant representation"
     },
     {
-      "term": "neural decoding"
+      "term": "binned trials"
     },
     {
       "term": "Magnetoencephalography",
@@ -83,5 +83,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "805f049fc5bf2de2ae318eb39353eda6f9adfecd0f443356ac7214d065d6642a"
+  "source_hash": "6383f028a897179e34494475f8018febc8f2dfa15aedc1ec7d13c5d75833e2c9"
 }
